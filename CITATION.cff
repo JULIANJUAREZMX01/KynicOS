@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: 'KynicOS: Sovereign Local AI Agents & Hybrid Python-Rust/WASM Operations Orchestrator'
+message: Si utilizas KynicOS o su arquitectura, cita el software con estos metadatos.
+type: software
+authors:
+- family-names: Juárez Alvarado
+  given-names: Julián Alexander
+  alias: JAJA.DEV
+  city: Cancún
+  country: MX
+  website: https://julianjuarezmx01.github.io/
+repository-code: https://github.com/JULIANJUAREZMX01/KynicOS
+url: https://julianjuarezmx01.github.io/proyectos/kynicos/
+abstract: Asistente de operaciones con sesiones persistentes, orquestación en Python, inferencia
+  local mediante Ollama y un canal Telegram. El proyecto documenta el arranque idempotente y
+  separa el módulo de búsqueda WASM.
+keywords:
+- rust
+- webassembly
+- python
+- ollama
+- local-ai
+- ai-agents
+- sovereign-ai
+- telegram-bot
+- adr
+- jaja-dev
